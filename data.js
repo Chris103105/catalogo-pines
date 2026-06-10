@@ -87,7 +87,7 @@ const pines = [
         fullDesc: 'Pin metálico de Snoopy con detalles precisos. Perfecto para tu colección o chaqueta.', 
         material: 'Metal y esmalte', size: '3.0 cm x 2.3 cm', 
         imageUrls: [
-            './img/Gb8.jpeg' // Cambiar por foto real
+            './img/GB8.jpeg' // Cambiar por foto real
         ]
     },
 
